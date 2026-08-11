@@ -1,0 +1,14 @@
+{
+  "name": "dafs-online-registration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Destiny Achievers Foundation School online student registration website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
+  }
+}
